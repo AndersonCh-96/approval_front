@@ -14,7 +14,7 @@ export default function Dashboard() {
   const { pendingVacations, pendingMoneyAdvances, fetchPendingVacations, fetchPendingMoneyAdvances } = useRequestStore();
   const [stats, setStats] = useState({ vacations: { pending: 0, approved: 0, rejected: 0 }, moneyAdvances: { pending: 0, approved: 0, rejected: 0 } });
 
-  const canApprove = user?.role?.name === 'Gerente' || user?.role?.name === 'RRHH' || user?.role?.name === 'Contador' || user?.role?.name === 'Admin';
+  const canApprove = user?.role?.name === 'Gerente' || user?.role?.name === 'RRHH' || user?.role?.name === 'Contador' || user?.role?.name === 'Admin' || user?.role?.name === 'Lider';
 
   useEffect(() => {
     loadStats();
